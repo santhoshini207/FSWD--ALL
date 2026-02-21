@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.m2e.core.pom.overview">
+		<list key="ciManagementUrl">
+		</list>
+		<list key="ciManagementSystem">
+		</list>
+		<list key="issueManagementSystem">
+		</list>
+		<list key="issueManagementUrl">
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\fswd\workspace\Constructor-di\src\main\java\com\klu\Constructor_di\App.java"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\fswd\workspace\CRUDDEMO\src\main\java\com\example\CRUDDEMO\App.java"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\fswd\workspace\HQLDemo\src\main\java\com\example\HQLDemo\App.java"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\fswd\workspace\fswd2"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\fswd\workspace\fswd2\pom.xml"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.klu"/>
+			<item value="com.klu.Constructor_di"/>
+			<item value="com.example.CRUDDEMO"/>
+			<item value="com.example.Skill_2"/>
+			<item value="com.example.HQLDemo"/>
+			<item value="com.example.student_CRUD"/>
+			<item value="com.example.hibernate_project1"/>
+		</list>
+		<list key="groupId">
+			<item value="com.klu"/>
+			<item value="com.example"/>
+		</list>
+		<list key="artifactId">
+			<item value="constuctor-di-new"/>
+			<item value="Constructor-di-1"/>
+			<item value="Constructor-di"/>
+			<item value="CRUDDEMO"/>
+			<item value="Skill-2"/>
+			<item value="HQLDemo"/>
+			<item value="student_CRUD"/>
+			<item value="hibernate-project1"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\Rest_Controller_Demo"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\Spring_CRUD_SSP"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\Spring_CRUD_SSP\Spring_CRUD_SSP"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\ProductSearch"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\ProductSearch\ProductSearch\.mvn"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\Ecommerce-backend"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\fswd\workspace\Constructor-DI"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\1fewd"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\1 fewd"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>
