@@ -97,13 +97,17 @@
 	</section>
 	<section name="MavenProjectImportWizardPage">
 		<list key="rootDirectory">
+			<item value="C:\Users\KAMALASANTHOSHINI\Downloads\Telegram Desktop\crud_frontend-main\crud_frontend-main"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\Downloads\Telegram Desktop\crud_frontend-main\crud_frontend-main\node_modules"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\Downloads\Telegram Desktop\crud_backend-main\crud_backend-main"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\fswd\workspace\Constructor-DI"/>
+			<item value="C:\Users\KAMALASANTHOSHINI\Downloads\Telegram Desktop"/>
 			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\Rest_Controller_Demo"/>
 			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\Spring_CRUD_SSP"/>
 			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\Spring_CRUD_SSP\Spring_CRUD_SSP"/>
 			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\ProductSearch"/>
 			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\ProductSearch\ProductSearch\.mvn"/>
 			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\Ecommerce-backend"/>
-			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\fswd\workspace\Constructor-DI"/>
 			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\1fewd"/>
 			<item value="C:\Users\KAMALASANTHOSHINI\OneDrive\Desktop\1 fewd"/>
 		</list>
